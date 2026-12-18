@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>AI Engineer & Full Stack Developer · IT Technical Lead</b><br>
-  15+ years building enterprise systems — from LLM integration and AI workflow automation to Single Sign-On, ERP and DevOps.
+  17+ years building enterprise systems — from LLM integration and AI workflow automation to Single Sign-On, ERP and DevOps.
 </p>
 
 <p align="center">
