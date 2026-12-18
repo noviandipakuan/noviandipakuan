@@ -31,8 +31,8 @@
 
 ### 🧠 Tech I work with
 
-**AI & LLM** — GPT-4 · Claude · Gemini · Qwen · Llama · DeepSeek · RAG · LangChain · n8n · Dify · OpenWebUI
-**Full Stack** — JavaScript · PHP · Python · Vue.js · Laravel · Node.js · MySQL · SQL Server
+**AI & LLM** — GPT-4 · Claude · Gemini · Qwen · Llama · DeepSeek · RAG · LangChain · n8n · Dify · OpenWebUI<br>
+**Full Stack** — JavaScript · PHP · Python · Vue.js · Laravel · Node.js · MySQL · SQL Server<br>
 **Enterprise & DevOps** — SSO / OAuth2 · Active Directory · SAP Business One · Docker · Jenkins · Linux
 
 ### 🏅 Certifications (BNSP)
